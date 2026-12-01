@@ -1,5 +1,8 @@
 # LedgerSense — Autonomous Audit & Indian Tax-Compliance Copilot
 
+<p align="center"><img src="docs/bunnyos-cover.svg" alt="LedgerSense project cover" width="100%"/></p>
+
+
 LedgerSense is an autonomous audit and Indian tax-compliance copilot designed for Indian businesses, chartered accountants, and tax professionals. It pairs multimodal perception models (such as Argon Vision) with rigorous, deterministic Python accounting and statutory rules engines to ingest invoices and receipts, reconcile them against bank statement CSVs, detect compliance and audit anomalies, enforce a mandatory human auditor sign-off gate, and commit double-entry books into balanced financial statements and draft ITR-3 tax schedules.
 
 ---
